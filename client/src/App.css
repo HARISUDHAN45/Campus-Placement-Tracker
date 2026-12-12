@@ -1,0 +1,14 @@
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px;
+}
+h1 {
+  color: #3225eb;
+  font-size: 36px;
+}
+p {
+  color: #3e6396;
+  font-size: 18px;
+}
