@@ -38,7 +38,7 @@ The initial static dashboard was improved with React state management and reusab
 
 **Screenshot:** Initial App.jsx code review by Code0.
 
-![Code0 App.jsx Review](client/src/screenshots/code0/activity-01-app-review.png)
+![Code0 App.jsx Review](screenshots/code0/activity-01-app-review.png)
 
 **Evidence description:**
 Screenshot showing the Code0 review of the initial React component and its recommendations regarding CSS classes, state management, reusable components, interactivity, accessibility and responsive design.

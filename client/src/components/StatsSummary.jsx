@@ -1,19 +1,15 @@
 
 function StatsSummary({ applications }) {
   const totalApplications = applications.length
-
   const interviewCount = applications.filter(
     app => app.status === "Interview"
   ).length
-
   const assessmentCount = applications.filter(
     app => app.status === "Assessment"
   ).length
-
   const selectedCount = applications.filter(
     app => app.status === "Selected"
   ).length
-
   return (
     <section className="stats-container">
 
@@ -40,5 +36,4 @@ function StatsSummary({ applications }) {
     </section>
   )
 }
-
 export default StatsSummary
