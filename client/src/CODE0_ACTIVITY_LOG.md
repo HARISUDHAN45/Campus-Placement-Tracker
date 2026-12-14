@@ -44,7 +44,7 @@ The initial static dashboard was improved with React state management and reusab
 Screenshot showing the Code0 review of the initial React component and its recommendations regarding CSS classes, state management, reusable components, interactivity, accessibility and responsive design.
 
 
-## Activity 02 — Application Review
+## Activity 2 — Application Review
 
 **Activity ID:** `activity-02-app-review`  
 **Tool:** Code0 (VS Code Extension)  
