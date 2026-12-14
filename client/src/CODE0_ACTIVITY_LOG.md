@@ -42,3 +42,36 @@ The initial static dashboard was improved with React state management and reusab
 
 **Evidence description:**
 Screenshot showing the Code0 review of the initial React component and its recommendations regarding CSS classes, state management, reusable components, interactivity, accessibility and responsive design.
+
+
+## Activity 02 — Application Review
+
+**Activity ID:** `activity-02-app-review`  
+**Tool:** Code0 (VS Code Extension)  
+**Project:** Campus Placement Tracker  
+**Activity Type:** Frontend Code Review and Improvement Suggestions
+
+### Objective
+Review the current React frontend implementation and identify improvements required to make the Campus Placement Tracker more functional, maintainable, and ready for backend integration.
+
+### Work Performed
+- Asked Code0 to review the existing Campus Placement Tracker project.
+- Examined its recommendations for state management and application form functionality.
+- Reviewed suggestions for dynamic data fetching from the backend.
+- Identified improvements related to component separation, responsive design, accessibility, and code quality.
+
+### Key Suggestions from Code0
+1. Implement complete add, edit, and delete functionality.
+2. Fetch application data dynamically from backend APIs.
+3. Use unique identifiers for React list keys.
+4. Improve responsive design and accessibility.
+5. Add loading states and error handling.
+6. Improve component separation and maintainability.
+7. Introduce frontend testing.
+
+### Outcome
+The review provided a development checklist for improving the existing frontend and preparing it for integration with the Node.js, Express, and MongoDB backend.
+
+**Evidence:** ![Code0 App.jsx Review](screenshots/code0/activity-02-app-review.png)
+
+**Status:** Review completed; recommendations to be implemented progressively.

@@ -3,28 +3,14 @@ import { useState } from 'react'
 import './App.css'
 import ApplicationForm from './components/ApplicationForm'
 import StatsSummary from './components/StatsSummary'
-
+import ApplicationList from './components/ApplicationList'
+import {
+  LayoutDashboard,
+  BriefcaseBusiness,
+  PlusCircle
+} from 'lucide-react'
 function App() {
-  const [applications, setApplications] = useState([
-    {
-      id: 1,
-      company: "Zoho",
-      role: "Software Developer",
-      status: "Interview"
-    },
-    {
-      id: 2,
-      company: "TCS",
-      role: "Graduate Engineer Trainee",
-      status: "Applied"
-    },
-    {
-      id: 3,
-      company: "Frigga Cloud",
-      role: "Software Development Intern",
-      status: "Assessment"
-    }
-  ])
+  const [applications, setApplications] = useState([])
 
   function handleAddApplication(newApplication) {
     setApplications((previousApplications) => [
@@ -32,34 +18,64 @@ function App() {
       newApplication
     ])
   }
-
   return (
-    <div className="dashboard">
+    <div className="app-layout">
 
-      <h1>Campus Placement Tracker</h1>
-      <p>Manage your placement applications in one place.</p>
+      <aside className="sidebar">
+        <div className="sidebar-brand">
+          <div className="brand-logo">CP</div>
+          <h2>CampusTrack</h2>
+        </div>
 
-      <ApplicationForm onAdd={handleAddApplication} />
+        <p className="sidebar-label">MENU</p>
 
-      <StatsSummary applications={applications} />
+       <nav className="sidebar-nav">
+          <a href="#overview" className="nav-link active">
+            <LayoutDashboard size={20} />
+            <span>Dashboard</span>
+         </a>
 
-      <h2 className="section-title">Recent Applications</h2>
+        <a href="#applications" className="nav-link">
+          <BriefcaseBusiness size={20} />
+            <span>Applications</span>
+        </a>
 
-      <div className="application-list">
-        {applications.map((app) => (
-          <div className="application-card" key={app.id}>
-            <div>
-              <h3>{app.company}</h3>
-              <p>{app.role}</p>
-            </div>
+        <a href="#add-application" className="nav-link">
+          <PlusCircle size={20} />
+            <span>Add Application</span>
+        </a>
+      </nav>
 
-            <span className="status">
-              {app.status}
-            </span>
+        <div className="sidebar-footer">
+          <p>Campus Placement Tracker</p>
+          <span>Manage your career journey</span>
+        </div>
+      </aside>
+
+      <main className="main-content">
+
+        <header className="topbar">
+          <div>
+            <h1>Campus Placement Tracker</h1>
+            <p>Welcome! Track your placement progress here.</p>
           </div>
-        ))}
-      </div>
+        </header>
 
+        <div className="dashboard-content">
+
+          <section id="overview">
+            <StatsSummary applications={applications} />
+          </section>
+
+          <section id="add-application">
+            <ApplicationForm onAdd={handleAddApplication} />
+          </section>
+
+          <section id="applications">
+            <ApplicationList applications={applications} />
+          </section>
+        </div>
+      </main>
     </div>
   )
 }
