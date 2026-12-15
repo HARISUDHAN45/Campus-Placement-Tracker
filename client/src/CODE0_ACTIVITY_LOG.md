@@ -75,3 +75,78 @@ The review provided a development checklist for improving the existing frontend 
 **Evidence:** ![Code0 App.jsx Review](screenshots/code0/activity-02-app-review.png)
 
 **Status:** Review completed; recommendations to be implemented progressively.
+
+## Activity 3 — Backend Code Review
+
+**Activity ID:** `activity-03-backend-review`  
+**Tool:** Code0 (VS Code Extension)  
+**Project:** Campus Placement Tracker  
+**Activity Type:** Backend Code Review and Improvement Suggestions
+
+### Objective
+Review the backend implementation and identify improvements related to API design, MongoDB integration, validation, security and error handling.
+
+### Work Performed
+- Asked Code0 to review the existing Node.js and Express backend.
+- Examined the MongoDB schema and database connection implementation.
+- Reviewed API routes and HTTP status code handling.
+- Identified potential improvements in validation and error handling.
+
+### Outcome
+The review helped evaluate backend code quality, API reliability and database integration.
+
+**Evidence:** ![Code0 Backend Review](screenshots/code0/activity-03-backend-review.png)
+
+**Status:** Review completed.
+
+---
+
+## Activity 4 — Frontend Code Review
+
+**Activity ID:** `activity-04-frontend-review`  
+**Tool:** Code0 (VS Code Extension)  
+**Project:** Campus Placement Tracker  
+**Activity Type:** Frontend Code Review and Improvement Suggestions
+
+### Objective
+Review the React frontend implementation and identify improvements related to component structure, state management, API integration and user experience.
+
+### Work Performed
+- Asked Code0 to review the React frontend components.
+- Examined state management and component communication.
+- Reviewed form validation and API integration.
+- Evaluated search, filtering, editing and deleting functionality.
+- Examined responsive design and accessibility.
+
+### Outcome
+The review helped identify opportunities to improve frontend code quality, usability and maintainability.
+
+**Evidence:** ![Code0 Frontend Review](screenshots/code0/activity-04-frontend-review.png)
+
+**Status:** Review completed.
+
+---
+
+## Activity 5 — API Testing and Error Handling Review
+
+**Activity ID:** `activity-05-api-testing-review`  
+**Tool:** Code0 (VS Code Extension)  
+**Project:** Campus Placement Tracker  
+**Activity Type:** API Testing and Error Handling Review
+
+### Objective
+Review API functionality and identify improvements in request validation, database error handling and frontend-backend communication.
+
+### Work Performed
+- Asked Code0 to examine the existing API implementation.
+- Reviewed handling of missing and invalid input fields.
+- Examined database failure and invalid ID scenarios.
+- Reviewed HTTP status codes and API error responses.
+- Evaluated frontend handling of network errors.
+
+### Outcome
+The review helped identify potential improvements in API reliability, validation and error handling.
+
+**Evidence:** ![Code0 API Testing Review](screenshots/code0/activity-05-api-testing-review.png)
+
+**Status:** Review completed.
