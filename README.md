@@ -200,11 +200,25 @@ The following functionality has been manually tested:
 - Placement analytics and reports.
 - Cloud deployment.
 
-## AI-Assisted Development
+## AI-Assisted Development – Code0
 
-Code0 was used as an AI-assisted development tool during the development process.
+Code0 was used as an AI-assisted development tool during the development of this project. It helped review the codebase, identify potential improvements, and evaluate frontend, backend, and API implementation.
 
-Document the actual Code0 activities performed during development, including the tasks where it assisted with code generation, debugging, review, or improvements.
+### Code0 Activities
+
+The following activities were performed using Code0:
+
+1. **React Component Review:** Reviewed the main React application component and identified opportunities for component separation and UI improvements.
+2. **Frontend Application Review:** Evaluated frontend functionality, component structure, state management, and user interactions.
+3. **Backend Code Review:** Reviewed Express server configuration, API routes, MongoDB schema, and backend error handling.
+4. **Frontend Component Review:** Reviewed individual React components, form validation, API integration, and application management functionality.
+5. **API Testing and Error Handling Review:** Evaluated API behavior for invalid inputs, database errors, and backend connection failures.
+
+### Activity Documentation
+
+For detailed prompts, activity descriptions, and screenshots of Code0 interactions, refer to:
+
+[View Code0 Development Activity Log](client/src/CODE0_ACTIVITY_LOG.md)
 
 ## Author
 
@@ -217,3 +231,4 @@ GitHub: [HARISUDHAN45](https://github.com/HARISUDHAN45)
 ![Dashboard](client/src/screenshots/dashboard.png)
 ![Applications](client/src/screenshots/applications.png)
 ![Add Application](client/src/screenshots/add-application.png)
+
